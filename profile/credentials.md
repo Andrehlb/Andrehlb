@@ -47,6 +47,8 @@
 
 - **PUC-Rio ECOA RAG** — PUC-Rio ECOA · IA e geração aumentada por recuperação de informações
 
+- **Introdução a LLMs** — PUC-Rio · TIC em Trilhas · 24h · concluído em jul/2026 · [Verificar certificado](https://trilhas.ecoa.puc-rio.br/admin/tool/certificate/index.php?code=5191290376AL)
+
 - **Microsoft Azure AI** — Microsoft · Language Studio e ML Studio · Lab
 
 - **IBM SkillsBuild** — IBM · Formação em IA e dados
