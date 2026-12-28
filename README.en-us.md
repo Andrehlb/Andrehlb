@@ -69,22 +69,12 @@
 ## Easter Egg
 
 <p align="center">
-  <strong>A playful detour is hidden inside this portfolio.</strong>
+  <a href="https://andrehlb.github.io/snake-game/pipa-royale/"><strong>🪁 Play Pipa Royale</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://andrehlb.github.io/snake-game/?return=https://github.com/Andrehlb%23easter-egg"><strong>🐍 Play Snake</strong></a>
 </p>
 
-<p align="center">
-  Collect tech tokens, discover projects, and keep the trail alive.
-</p>
-
-<p align="center">
-  <a href="https://andrehlb.github.io/snake-game/?return=https://github.com/Andrehlb%23easter-egg">
-    <img
-      src="Assets/Profile-Icons/menu/easter-egg.svg"
-      alt="Play Snake"
-      height="56"
-    >
-  </a>
-</p>
+<p align="center">Play for free in your browser. In Pipa Royale, take on the computer or a friend on the same keyboard.</p>
 
 <a id="contact"></a>
 

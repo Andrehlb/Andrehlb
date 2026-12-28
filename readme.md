@@ -69,22 +69,12 @@
 ## Easter Egg
 
 <p align="center">
-  <strong>Um desvio divertido está escondido neste portfólio.</strong>
+  <a href="https://andrehlb.github.io/snake-game/pipa-royale/"><strong>🪁 Jogar Pipa Royale</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://andrehlb.github.io/snake-game/?return=https://github.com/Andrehlb%23easter-egg"><strong>🐍 Jogar Snake</strong></a>
 </p>
 
-<p align="center">
-  Colete tokens de tecnologia, descubra projetos e mantenha a trilha viva.
-</p>
-
-<p align="center">
-  <a href="https://andrehlb.github.io/snake-game/?return=https://github.com/Andrehlb%23easter-egg">
-    <img
-      src="Assets/Profile-Icons/menu/easter-egg.svg"
-      alt="Jogar Snake"
-      height="56"
-    >
-  </a>
-</p>
+<p align="center">Jogue grátis no navegador. No Pipa Royale, enfrente a máquina ou um amigo no mesmo teclado.</p>
 
 <a id="contact"></a>
 

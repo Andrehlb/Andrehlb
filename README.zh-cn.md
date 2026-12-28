@@ -69,22 +69,12 @@
 ## 彩蛋
 
 <p align="center">
-  <strong>这个作品集中藏着一段有趣的探索之旅。</strong>
+  <a href="https://andrehlb.github.io/snake-game/pipa-royale/"><strong>🪁 玩 Pipa Royale</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://andrehlb.github.io/snake-game/?return=https://github.com/Andrehlb%23easter-egg"><strong>🐍 玩 Snake</strong></a>
 </p>
 
-<p align="center">
-  收集技术代币，发现项目，让探索继续。
-</p>
-
-<p align="center">
-  <a href="https://andrehlb.github.io/snake-game/?return=https://github.com/Andrehlb%23easter-egg">
-    <img
-      src="Assets/Profile-Icons/menu/easter-egg.svg"
-      alt="玩 Snake"
-      height="56"
-    >
-  </a>
-</p>
+<p align="center">直接在浏览器中免费游玩。在 Pipa Royale 中，你可以挑战电脑，也可以和朋友共用键盘对战。</p>
 
 <a id="contact"></a>
 
