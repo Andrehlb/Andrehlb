@@ -69,7 +69,7 @@
 ## Sorpresa oculta
 
 <p align="center">
-  <a href="https://andrehlb.github.io/snake-game/pipa-royale/"><strong>🪁 Jugar Pipa Royale</strong></a>
+  <a href="https://andrehlb.github.io/pipa-royale/"><strong>🪁 Jugar Pipa Royale</strong></a>
   &nbsp; · &nbsp;
   <a href="https://andrehlb.github.io/snake-game/?return=https://github.com/Andrehlb%23easter-egg"><strong>🐍 Jugar Snake</strong></a>
 </p>
