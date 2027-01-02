@@ -69,7 +69,7 @@
 ## 彩蛋
 
 <p align="center">
-  <a href="https://andrehlb.github.io/snake-game/pipa-royale/"><strong>🪁 玩 Pipa Royale</strong></a>
+  <a href="https://andrehlb.github.io/pipa-royale/"><strong>🪁 玩 Pipa Royale</strong></a>
   &nbsp; · &nbsp;
   <a href="https://andrehlb.github.io/snake-game/?return=https://github.com/Andrehlb%23easter-egg"><strong>🐍 玩 Snake</strong></a>
 </p>
